@@ -29,7 +29,7 @@ The shared `check-quotes.py` was run because this project's snapshot lacks the s
 
 | Span | Verification | Verdict |
 |---|---|---|
-| “be used indifferently as pronouns or as modifiers of nouns” | Palmer, printed p. 24, §40, paragraph 2. The original HathiTrust single-page PDF is `/Users/brettreynolds/pdf-inbox/mdp-39015030925641-66-1788830062.pdf`. Text was extracted afresh and matched, including “modifiers,” to the current source. The 1927 impression/1924 first-edition distinction was previously verified. | Exact consecutive wording. The surrounding “most members” qualification remains. No ellipsis, insertion or changed emphasis. |
+| “be used indifferently as pronouns or as modifiers of nouns” | Palmer, printed p. 24, §40, paragraph 2. The original HathiTrust single-page PDF is `/Users/brettreynolds/projects/LLM-CLI-projects/literature/palmer_grammar_spoken_english_p24.pdf`. Text was extracted afresh and matched, including “modifiers,” to the current source. The 1927 impression/1924 first-edition distinction was previously verified. | Exact consecutive wording. The surrounding “most members” qualification remains. No ellipsis, insertion or changed emphasis. |
 | “List of determinatives in English” | Linked resource title in the first determinative-definition footnote, attached to the named Cambridge grammar's resource link. | A title, not an unattributed assertion or scholarly quotation. Retain as a title. |
 
 The unrelated `/tmp/determinatives-palmer.txt` is a later-edition text with different wording (“qualifiers”); it was not used to clear the 1924 quotation. The source page above resolves the quotation-checker's missing-copy warning without an override.

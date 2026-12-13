@@ -13,10 +13,10 @@ Checked by Claude (Opus 5), 19 September 2026. The manuscript was read-only.
 | `hudson2010wordgrammar` | `literature/hudson-2010-introduction-to-word-grammar.pdf` | PDF 271 = p. 253 (+18); running head "English words 253" |
 | `vaneynde2003determiner` | `literature/VanEynde2003_On_the_notion_determiner.pdf` (+ .md) | PDF 2 = p. 392 (+390); page footers 392–396 |
 | `VanEynde_2007_BigMess` | `literature/VanEynde_2007_BigMess.pdf` (+ .md) | PDF 16 = p. 430 (+414); page footers |
-| `lyons1968` pp. 232–235 | `~/pdf-inbox/grammatical_structure.pdf` (ch. 6; **not** the ch. 7 file in `literature/`) | PDF 24 = p. 232 (+208); running heads |
+| `lyons1968` pp. 232–235 | `literature/lyons1968-grammatical-structure.pdf` (ch. 6; **not** the ch. 7 file in `literature/`) | PDF 24 = p. 232 (+208); running heads |
 | `lyons1968` p. 279 | `literature/lyons1968-grammatical-categories.pdf` (ch. 7) | PDF 10 = p. 279 (+269); running head "7.2. Deictic categories 279" |
 | `lyons1999` | `literature/Lyons1999_Definiteness.pdf` | PDF 349 = p. 331 (+18); page footers |
-| `palmer1924` | `~/pdf-inbox/mdp-39015030925641-66-1788830062.pdf` (+ .md), single page | printed p. 24 (folio on page) |
+| `palmer1924` | `literature/palmer_grammar_spoken_english_p24.pdf` (+ .md), single page | printed p. 24 (folio on page) |
 | `postal1966` | `literature/Postal1969_On_so-called_pronouns.pdf` (+ .md). **This is not the 1966 original or the 1969 reprint** (see Postal below) | PDF 3 = p. 14 (+11); running heads "14 Postal" |
 | `sommerstein1972` | `literature/sommerstein-1972-so-called-definite-article-english.pdf` (+ .md) | PDF 2 = p. 197 (+195); PDF 1 is the JSTOR cover |
 | `spinillo2004reconceptualising` | **not obtained** (see Spinillo below); abstract only, via OpenAlex API | n/a |
@@ -130,7 +130,7 @@ I didn't drive the browser through the Cloudflare check: the task authorized cur
 
 ## Minor notes (not counted as findings)
 
-- l. 804: narrow `lyons1968` 232–235 to 232–233. The ch. 6 source sits in `~/pdf-inbox/grammatical_structure.pdf` and hasn't been copied into `literature/`.
+- l. 804: narrow `lyons1968` 232–235 to 232–233. The ch. 6 source sits in `literature/lyons1968-grammatical-structure.pdf`.
 - l. 768: the common/proper/pronoun clause is supported by 2010: 254, not by the 2004: 9–10 citation at the end of the sentence.
 - l. 770: Hudson's criteria are stated on p. 8, and the set-asides on pp. 9–10.
 - Corpus note for §articles (l. 287): Hudson (2010: 253) makes the same verb-with-or-without-object analogy (SING) that the manuscript attributes to Spinillo (2004: 140–144).
