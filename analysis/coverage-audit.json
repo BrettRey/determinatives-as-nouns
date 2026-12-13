@@ -616,7 +616,7 @@
         "D",
         "D"
       ],
-      "note": "the rich by adjectival Mod–Head fusion, retained in all four; bare numerous, multiple, countless are attested overlaps the article leaves unanalysed (§2.5), so a U would be right for them alone."
+      "note": "the rich by ordinary Head, with an AdjP heading Nom, in all four (Reynolds 2026, §4; CGEL has adjectival Mod–Head fusion, which earlier versions of this audit held fixed in all four); bare numerous, multiple, countless are attested overlaps the article leaves unanalysed (§2.5), so a U would be right for them alone."
     },
     "partitive|every": {
       "codes": [
@@ -706,7 +706,7 @@
         "D",
         "D"
       ],
-      "note": "the few, the lucky few: Det plus a Nom headed by few (I1, I2); Mod–Head fusion, the adjectival configuration (I3, I4), with the exclusion of a determiner inside the fused phrase stated among the inner-phrase restrictions (§5.2). Under I2 the derivation goes through the admission of D as a head of Nom and NP."
+      "note": "the few, the lucky few: Det plus a Nom headed by few (I1, I2); Mod–Head fusion (I3, I4), with the exclusion of a determiner inside the fused phrase stated among the inner-phrase restrictions (§5.2). With adjectives on ordinary Head, I3 and I4 use Mod–Head only for determinatives; the cell stays D, as it was when the configuration was shared with adjectives, so the totals don't count that change against fusion. Under I2 the derivation goes through the admission of D as a head of Nom and NP."
     },
     "ext_det|cardinals": {
       "codes": [
@@ -760,7 +760,7 @@
         "D",
         "D"
       ],
-      "note": "the rich, the idle rich: adjectival Mod–Head fusion in all four."
+      "note": "the rich, the idle rich: Det plus a Nom headed by an AdjP in all four."
     },
     "int_mod|gradable": {
       "codes": [
@@ -1408,5 +1408,9 @@
     "retained_fusion": "Nominal nylon and double constructions are held fixed alongside adjectival fusion, but are not scored cells.",
     "genitives": "Simple determinative genitive restrictions and anaphoric genitive agreement/complement conditions are not scored cells; comparative costs are discussed qualitatively.",
     "polarity": "Positive interpretation of a few/a little is a convention of the peripheral-a construction, not measured by the cell totals."
+  },
+  "_scope_corrections_2026_12_13": {
+    "adjectival_head": "Adjectives (the rich) and the nouns nylon and double now have ordinary Head in all four implementations, following Reynolds (2026, §§2, 4); before 13 December 2026 the audit held CGEL's Mod–Head fusion fixed for them. Codes unchanged: the adjective cells were D in all four and stay D, and ext_det|gradable keeps D for I3 and I4 although their Mod–Head now serves only determinatives. Ordinary Head for these words is Brett's decision (13 December 2026); keeping the codes is Claude's coding choice, awaiting Brett's review.",
+    "i3_label": "I3 is CGEL's analysis of the determinatives; for adjectives it no longer matches CGEL, which has Mod–Head."
   }
 }
